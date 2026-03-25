@@ -1,0 +1,279 @@
+<body>
+  <html lang="fr">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Une Nouvelle Tradition</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+        background: #fafafa;
+        color: #333
+      }
+
+      nav {
+        position: sticky;
+        top: 0;
+        background: white;
+        padding: 10px;
+        text-align: center;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05)
+      }
+
+      nav button {
+        margin: 5px;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 20px;
+        background: #f0f0f0;
+        cursor: pointer
+      }
+
+      nav button:hover {
+        background: #ddd
+      }
+
+      .page {
+        display: none;
+        padding: 20px
+      }
+
+      .active {
+        display: block
+      }
+
+      .hero {
+        padding: 60px 20px;
+        text-align: center;
+        background: linear-gradient(120deg, #f6d365, #fda085);
+        color: white
+      }
+
+      .hero h1 {
+        font-size: 32px;
+        margin-bottom: 10px
+      }
+
+      .hero p {
+        font-size: 18px
+      }
+
+      .card {
+        background: white;
+        padding: 20px;
+        border-radius: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05)
+      }
+
+      .card h2 {
+        color: #fda085;
+        margin-bottom: 10px
+      }
+
+      .card h3 {
+        color: #f6d365;
+        margin-bottom: 10px
+      }
+
+      ul {
+        margin-left: 20px
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        margin-top: 10px;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid #ddd
+      }
+
+      button.submit,
+      button {
+        background: #fda085;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 10px;
+        margin-top: 10px;
+        cursor: pointer
+      }
+
+      img,
+      iframe {
+        width: 100%;
+        border-radius: 15px;
+        margin-top: 10px
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <nav>
+      <button id="btnHome">Accueil</button>
+      <button id="btnProjects">Projets</button>
+      <button id="btnEvent">Événement</button>
+      <button id="btnContact">Contact</button>
+    </nav>
+
+    <!-- ACCUEIL -->
+    <div id="home" class="page active">
+      <div class="hero">
+        <h1>Une Nouvelle Tradition</h1>
+        <p>Créer. Partager. Rassembler.</p>
+      </div>
+      <div class="card">
+        <h2>Bienvenue sur mon univers</h2>
+        <p>Ici, je ne vous propose pas simplement une présentation classique, mais une véritable immersion dans mon parcours. À travers ce site, je partage mes différentes expériences, construites au fil du temps.</p>
+        <p>Chaque étape a contribué à façonner ma manière de penser, de créer et de travailler. Qu’il s’agisse de projets concrets, de collaborations ou de découvertes personnelles, tout ce que vous trouverez ici reflète une évolution constante et une volonté de découvrir toujours plus.</p>
+        <p>Ce site a été imaginé comme un lieu de découverte. On n’y suit pas seulement un chemin, on explore, on s’arrête, on observe. Chaque page révèle une nouvelle facette de mon univers, entre compétences, curiosité et créativité.</p>
+        <p>J’accorde une importance particulière aux détails, à la cohérence et à la manière dont les idées prennent forme. Pour moi, chaque expérience est une opportunité de découvrir et d’apporter une valeur unique.</p>
+        <p>Prenez le temps de parcourir ces pages. Derrière chaque projet se cache une histoire, un contexte, une intention. Entre diversité des expériences, richesse des domaines et envie constante d’évoluer, ce site est une invitation à mieux comprendre mon parcours…</p>
+        <p>✨ Entrez, explorez, et laissez-vous guider !!</p>
+      </div>
+    </div>
+
+    <!-- PROJETS -->
+    <div id="projects" class="page">
+      <div class="card">
+        <h2>Projets</h2>
+
+        <h3>Interviews de jeunes</h3>
+        <p>J’ai interviewé des jeunes pour comprendre comment les traditions suisses sont transmises et adaptées aujourd’hui. Ces échanges permettent de découvrir ce qui rend ces coutumes vivantes et actuelles.</p>
+        <input id="interviewsImg" placeholder="URL Image Interviews">
+        <button onclick="updateImg('interviewsImg','interviewsImgDisplay')">Mettre à jour l'image</button>
+        <img id="interviewsImgDisplay" src="" alt="Interviews">
+
+        <input id="interviewsVid" placeholder="Lien YouTube Interviews">
+        <button onclick="updateVideo('interviewsVid','interviewsVidDisplay')">Mettre à jour la vidéo</button>
+        <iframe id="interviewsVidDisplay" src="" allowfullscreen></iframe>
+
+        <h3>Cours de Yodel</h3>
+        <p>Participation à un cours de yodel pour expérimenter cette pratique vocale typique des Alpes et comprendre la dynamique de groupe.</p>
+        <input id="yodelImg" placeholder="URL Image Yodel">
+        <button onclick="updateImg('yodelImg','yodelImgDisplay')">Mettre à jour l'image</button>
+        <img id="yodelImgDisplay" src="" alt="Cours Yodel">
+
+        <input id="yodelVid" placeholder="Lien YouTube Yodel">
+        <button onclick="updateVideo('yodelVid','yodelVidDisplay')">Mettre à jour la vidéo</button>
+        <iframe id="yodelVidDisplay" src="" allowfullscreen></iframe>
+
+        <h3>La Désalpes</h3>
+        <p>Découverte du fonctionnement de la Désalpes : rassemblement des troupeaux, fêtes de villages, musique et esprit communautaire.</p>
+        <input id="desalpesImg" placeholder="URL Image Désalpes">
+        <button onclick="updateImg('desalpesImg','desalpesImgDisplay')">Mettre à jour l'image</button>
+        <img id="desalpesImgDisplay" src="" alt="La Désalpes">
+
+        <input id="desalpesVid" placeholder="Lien YouTube Désalpes">
+        <button onclick="updateVideo('desalpesVid','desalpesVidDisplay')">Mettre à jour la vidéo</button>
+        <iframe id="desalpesVidDisplay" src="" allowfullscreen></iframe>
+
+      </div>
+    </div>
+
+    <!-- ÉVÉNEMENT -->
+    <div id="event" class="page">
+      <div class="card">
+        <h2>Neuch’ Alpes – L’événement</h2>
+        <p>Et si, le temps d’un week-end, Neuchâtel devenait le terrain de jeu des traditions suisses… version fun et revisitée ?</p>
+        <p>Imagine : tu arrives dans un grand espace en plein air, et déjà tu entends des voix qui résonnent — quelqu’un lance un yodel, et tout le monde répond en rigolant. Un peu plus loin, des groupes s’affrontent dans des défis inspirés de la lutte suisse. Sur la pelouse, ça court, ça lance, ça joue.</p>
+        <p>Ici, les traditions ne sont pas à regarder. Elles sont faites pour être vécues. Tu peux essayer un yodel avec tes potes, tester ta force dans une version fun du Schwingen, ou relever des défis de lancer inspirés des fêtes alpines. Tout est pensé pour bouger, rire, créer… et surtout partager.</p>
+        <p>Au fil de la journée, tu passes d’un défi à l’autre, tu rencontres du monde, tu fais équipe, tu te dépasses sans même t’en rendre compte. Et quand tout le monde se retrouve à la fin, l’ambiance monte encore : musique, énergie, moments collectifs…</p>
+        <p>C’est une fête où tu te sens libre. Une fête où tu fais partie du jeu. Neuchâtel t’attend. Et cette fois, c’est toi qui écris l’histoire.</p>
+
+        <!-- Image et vidéo événement -->
+        <input id="eventImg" placeholder="URL Image Événement">
+        <button onclick="updateImg('eventImg','eventImgDisplay')">Mettre à jour l'image</button>
+        <img id="eventImgDisplay" src="" alt="Événement">
+
+        <input id="eventVid" placeholder="Lien YouTube Événement">
+        <button onclick="updateVideo('eventVid','eventVidDisplay')">Mettre à jour la vidéo</button>
+        <iframe id="eventVidDisplay" src="" allowfullscreen></iframe>
+
+        <div class="card">
+          <h2>Je participe 🎟️</h2>
+          <input id="name" placeholder="Nom">
+          <input id="email" placeholder="Email">
+          <button class="submit" onclick="register()">Je participe</button>
+          <p id="ok"></p>
+        </div>
+
+        <div class="card">
+          <h2>Description des activités</h2>
+          <ul>
+            <li><strong>Zone Yodel</strong> : ateliers, chorale participative, parcours et défis.</li>
+            <li><strong>Zone Schwingen</strong> : mini luttes et parcours d’agilité.</li>
+            <li><strong>Zone Steinstossen</strong> : lancer de pierres en mousse ou ballons.</li>
+            <li><strong>AlpenLab</strong> : peinture, instruments et customisation d’accessoires.</li>
+            <li><strong>AlpenBeats</strong> : mini-concerts et danse collective.</li>
+            <li><strong>Défi des Alpes</strong> : parcours combiné avec relais final.</li>
+            <li><strong>Parcours Aventure</strong> : course d’obstacles et chasse au trésor.</li>
+          </ul>
+
+          <h3>Déroulement type</h3>
+          <ul>
+            <li>10h–11h : Échauffement collectif</li>
+            <li>11h–12h30 : Parcours Yodel, Mini Schwingen, Lancer de pierres</li>
+            <li>12h30–13h30 : Pause repas</li>
+            <li>13h30–15h30 : Défi des Alpes complet</li>
+            <li>15h30–16h30 : Ateliers créatifs</li>
+            <li>16h30–17h30 : Course Alpine Challenge et relais d’équipe</li>
+            <li>17h30–19h : Spectacle final et flashmob</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CONTACT -->
+      <div id="contact" class="page">
+        <div class="card">
+          <h2>Contact</h2>
+          <p>Pour toute question ou participation :</p>
+          <p>Nom : Bourquin Alizée</p>
+          <p>Email : alizee.bourquin1102@gmail.com</p>
+        </div>
+      </div>
+
+      <script>
+        // --- Navigation ---
+        function showPage(id) {
+          document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+          document.getElementById(id).classList.add('active');
+        }
+        document.getElementById('btnHome').addEventListener('click', () => showPage('home'));
+        document.getElementById('btnProjects').addEventListener('click', () => showPage('projects'));
+        document.getElementById('btnEvent').addEventListener('click', () => showPage('event'));
+        document.getElementById('btnContact').addEventListener('click', () => showPage('contact'));
+        // --- Formulaire "Je participe" ---
+        function register() {
+          let n = document.getElementById('name').value.trim();
+          let e = document.getElementById('email').value.trim();
+          if (!n || !e) {
+            document.getElementById('ok').innerText = "⚠️ Merci de remplir nom et email";
+            return;
+          }
+          let list = JSON.parse(localStorage.getItem('insc') || "[]");
+          list.push({
+            n,
+            e
+          });
+          localStorage.setItem('insc', JSON.stringify(list));
+          document.getElementById('ok').innerText = "✅ Inscription validée !";
+          document.getElementById('name').value = "";
+          document.getElementById('email').value = "";
+        }
+        // --- Fonctions dynamiques pour images ---
+        function updateImg(inputId, imgId) {
+          const url = document.getElementById(inputId).value.trim();
+          document.getElementById(imgId).src = url;
+        }
+        // --- Fonctions dynamiques pour vidéos ---
+        function updateVideo(inputId, iframeId) {
+          let url = document.getElementById(inputId).value.trim();
+          if (url.includes("watch?v=")) url = url.replace("watch?v=", "embed/");
+          document.getElementById(iframeId).src = url;
+        }
+      </script>
